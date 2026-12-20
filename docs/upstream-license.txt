@@ -1,0 +1,5 @@
+Instructables licence field (both articles): Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Articles: https://www.instructables.com/DIY-Weather-Station-With-ESP32/ and https://www.instructables.com/DIY-Arduino-Rain-Gauge/ by Giovanni Aggiustatutto.
+Covers the article text, the attached STL and TXT files, the inline code (ESPHome YAML, Home Assistant template)
+and the author photos. Hawkridge's adapted firmware/weather-station.yaml is shared under the same licence.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt

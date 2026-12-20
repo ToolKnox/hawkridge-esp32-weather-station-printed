@@ -1,0 +1,1091 @@
+{
+    "favorites": 1087,
+    "featureFlag": true,
+    "keywords": [
+        "Weather station",
+        "DIY Weather station",
+        "Arduino Weather station",
+        "ESP32 Weather station",
+        "Home Assistant Weather",
+        "ESP32 project",
+        "Anemometer",
+        "Rain gauge",
+        "Wind vane",
+        "tinkercad",
+        "tinker3D"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "jessyratfink",
+    "urlString": "DIY-Weather-Station-With-ESP32",
+    "downloadUrl": "https://content.instructables.com/FDA/ZUQV/L8FXA4KY/FDAZUQVL8FXA4KY.jpg",
+    "publishDate": "2022-09-27 07:27:26.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/DIY-Weather-Station-With-ESP32/",
+    "title": "DIY Weather Station With ESP32",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "tinkercad",
+        "Tinker3D",
+        "TinkerExternal"
+    ],
+    "supplies": "<p>To build the weahter station, we will need:<\/p><ol><li data-list=\"bullet\">ESP32 board with external wifi antenna<\/li><li data-list=\"bullet\">micro usb cable<\/li><li data-list=\"bullet\">plastic box for the electronics<\/li><li data-list=\"bullet\">DHT22 temperature and humidity sensor<\/li><li data-list=\"bullet\">BMP180 pressure sensor<\/li><li data-list=\"bullet\">various wires and cables<\/li><li data-list=\"bullet\">3D printer white filament<\/li><li data-list=\"bullet\">5v to 3,3v level shifters<\/li><li data-list=\"bullet\">6 Hall effect sensors<\/li><li data-list=\"bullet\">perfboard<\/li><li data-list=\"bullet\">M4 and M5 threaded rods<\/li><li data-list=\"bullet\">M4 and M5 bolts and nuts<\/li><\/ol><p>and a lot of other things i forgot to add to the list!<\/p><p>Tools:<\/p><ol><li data-list=\"bullet\">3D printer<\/li><li data-list=\"bullet\">soldering iron<\/li><li data-list=\"bullet\">drill<\/li><li data-list=\"bullet\">hot glue<\/li><li data-list=\"bullet\">computer<\/li><\/ol><p>Also, to connect the project to the app you need to have <a href=\"https://www.home-assistant.io\" rel=\"nofollow noopener noreferrer\">Home Assistant<\/a> running on a raspberry pi or on a computer. If you don't have Home Assistant you can connect the weather station to <a href=\"https://blynk.io\" rel=\"nofollow noopener noreferrer\">Blynk<\/a>, but you need to write the code for it. If you write the code for Blynk, if you like you can share it so others can use it.<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FBFYEBUL8FXA4KT.jpg",
+        "modifiedDate": "2022-09-25 04:02:34.0",
+        "width": 4172,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FDA/ZUQV/L8FXA4KY/FDAZUQVL8FXA4KY.jpg",
+        "imageNotes": [],
+        "id": "FDAZUQVL8FXA4KY",
+        "height": 3477
+    },
+    "maxStepsAllowed": 151,
+    "id": "ES5P4IHL8FXA4K3",
+    "editVersion": 1158,
+    "homePageFeaturedDate": "2022-09-27 07:32:17.0",
+    "views": 255046,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "jessyratfink",
+    "comments": 150,
+    "author": {
+        "website": {
+            "title": "",
+            "url": ""
+        },
+        "downloadUrl": "https://content.instructables.com/FZ8/Q027/L7887WB3/FZ8Q027L7887WB3.png",
+        "about": "DIY electronics, Arduino and ESP32 projects, home automation and much more! You can find me on YouTube (Giovanni Aggiustatutto) and on Instagram (@giovanniaggiustatutto).",
+        "socialHandles": [
+            {
+                "handle": "Giovanni Aggiustatutto",
+                "title": "YouTube"
+            },
+            {
+                "handle": "giovanniaggiustatutto",
+                "title": "Instagram"
+            }
+        ],
+        "id": "MMWN3O0L7887W9X",
+        "screenName": "Giovanni Aggiustatutto",
+        "isAdmin": false,
+        "followersCount": 671,
+        "recent": [
+            {
+                "urlString": "Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti",
+                "downloadUrl": "https://content.instructables.com/FV6/6FBO/MGJQ2FJU/FV66FBOMGJQ2FJU.jpg",
+                "title": "Portable USB-C Lab Bench Power Supply With Magnetic Lamp"
+            },
+            {
+                "urlString": "ESP32-Irrigation-System-With-Water-Reservoir",
+                "downloadUrl": "https://content.instructables.com/FXU/O0H8/MBM8UVWU/FXUO0H8MBM8UVWU.jpg",
+                "title": "ESP32 Irrigation System With Water Reservoir"
+            },
+            {
+                "urlString": "All-in-one-RGBW-LEDs-Controller-With-Temperature-a",
+                "downloadUrl": "https://content.instructables.com/FGH/FO8G/M7G7O1F8/FGHFO8GM7G7O1F8.jpg",
+                "title": "All-in-one RGBW LEDs Controller With Temperature and PIR Sensors!"
+            },
+            {
+                "urlString": "Solar-Christmas-Lights",
+                "downloadUrl": "https://content.instructables.com/FAP/MXNM/M471JDIO/FAPMXNMM471JDIO.jpg",
+                "title": "Solar Christmas Lights"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 140,
+            "files": [
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/ZnDZD35Qw7E?feature=oembed\" title=\"Stazione METEO connessa a Internet con ESP32 - FAI da TE\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/FTQ/V4GH/L8FXA4TO/FTQV4GHL8FXA4TO.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Giovanni Aggiustatutto",
+                    "embedType": "VIDEO",
+                    "name": "Stazione METEO connessa a Internet con ESP32 - FAI da TE",
+                    "modifiedDate": "2022-09-25 05:39:42.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "FTQV4GHL8FXA4TO",
+                    "embedResourceUrl": "https://youtu.be/ZnDZD35Qw7E",
+                    "embedHost": "YouTube",
+                    "height": 360
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5746.jpg",
+                    "modifiedDate": "2022-09-25 04:02:22.0",
+                    "width": 4172,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBF/YEBU/L8FXA4KT/FBFYEBUL8FXA4KT.jpg",
+                    "imageNotes": [],
+                    "id": "FBFYEBUL8FXA4KT",
+                    "height": 3477
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/",
+            "id": "SPXR0P4L8FXA4L8",
+            "title": "DIY Weather Station With ESP32",
+            "body": "<p>Hello! Today we are going to look at this smart weather station I built. The weather station I built measures temperature, humidity, air pressure, wind speed and direction, and the amount of rain that falls. All the data is collected by an ESP32, which is a kind of Arduino, and via wifi it is sent to the mobile app. On the app, or on the web page, we can see real-time data from the weather station and graphs, for example of the temperature, with minimum and maximum of every day, and the pressure graph, which we can use to make a rough weather forecast. If this sounds difficult, don't worry, in this guide you can find all the informations.<\/p><p><br><\/p><p>To see more details about the construction, watch the&nbsp;<a href=\"https://youtu.be/ZnDZD35Qw7E\" rel=\"nofollow noopener noreferrer\">video on YouTube<\/a>&nbsp;(it is in&nbsp;<strong>Italian<\/strong>&nbsp;but it has&nbsp;<strong>English subtitles<\/strong>).<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 126,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5628.JPG",
+                    "modifiedDate": "2022-09-25 14:00:54.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVZ/HWBC/L8HCQOMP/FVZHWBCL8HCQOMP.jpg",
+                    "imageNotes": [],
+                    "id": "FVZHWBCL8HCQOMP",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sens temperatura (3).jpg",
+                    "modifiedDate": "2022-09-25 14:00:38.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXG/IJRH/L8HCQOK8/FXGIJRHL8HCQOK8.jpg",
+                    "imageNotes": [],
+                    "id": "FXGIJRHL8HCQOK8",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sens temperatura (4).jpg",
+                    "modifiedDate": "2022-09-25 14:00:43.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTM/9VTS/L8HCQOKV/FTM9VTSL8HCQOKV.jpg",
+                    "imageNotes": [],
+                    "id": "FTM9VTSL8HCQOKV",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sens temperatura (2).jpg",
+                    "modifiedDate": "2022-09-25 14:01:07.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8Q/EJ9F/L8HCQOOR/F8QEJ9FL8HCQOOR.jpg",
+                    "imageNotes": [],
+                    "id": "F8QEJ9FL8HCQOOR",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://www.tinkercad.com/embed/8hAnfPLnTDB?editbtn=1\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Stevenson Screen 3",
+                    "modifiedDate": "2022-09-26 10:08:17.0",
+                    "id": "F94IF7ZL8IS5561",
+                    "embedResourceUrl": "https://www.tinkercad.com/things/8hAnfPLnTDB",
+                    "embedHost": "Tinkercad",
+                    "embedAuthor": "Giovanni Aggiustatutto"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FMS/KOVU/L8IS5551/forge-derivs/51df41201/Stevenson-Screen-3-(2).svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Stevenson-Screen-3-(2).svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:08:21.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F4U/3KR3/L8IS6STH/F4U3KR3L8IS6STH.png",
+                        "imageNotes": [],
+                        "id": "F4U3KR3L8IS6STH",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Stevenson Screen 3 (2).stl",
+                    "modifiedDate": "2022-09-26 10:08:04.0",
+                    "downloadUrl": "https://content.instructables.com/FMS/KOVU/L8IS5551/FMSKOVUL8IS5551.stl",
+                    "id": "FMSKOVUL8IS5551",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FMS/KOVU/L8IS5551/FMSKOVUL8IS5551.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F3C/SK7J/L8IS5552/forge-derivs/c8f887a51/Stevenson-Screen-3.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Stevenson-Screen-3.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:08:23.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F5D/Y8FP/L8IS5564/F5DY8FPL8IS5564.png",
+                        "imageNotes": [],
+                        "id": "F5DY8FPL8IS5564",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Stevenson Screen 3.stl",
+                    "modifiedDate": "2022-09-26 10:08:05.0",
+                    "downloadUrl": "https://content.instructables.com/F3C/SK7J/L8IS5552/F3CSK7JL8IS5552.stl",
+                    "id": "F3CSK7JL8IS5552",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F3C/SK7J/L8IS5552/F3CSK7JL8IS5552.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F5H/UY1R/L8IS5553/forge-derivs/e90c978d1/Stevenson-Screen-3-(1).svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Stevenson-Screen-3-(1).svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:08:24.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F0O/IQEM/L8IS5V0X/F0OIQEML8IS5V0X.png",
+                        "imageNotes": [],
+                        "id": "F0OIQEML8IS5V0X",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Stevenson Screen 3 (1).stl",
+                    "modifiedDate": "2022-09-26 10:08:06.0",
+                    "downloadUrl": "https://content.instructables.com/F5H/UY1R/L8IS5553/F5HUY1RL8IS5553.stl",
+                    "id": "F5HUY1RL8IS5553",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F5H/UY1R/L8IS5553/F5HUY1RL8IS5553.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step1/Temperature-Sensor/",
+            "id": "SMMR2LSL8FXA4LB",
+            "title": "Temperature Sensor",
+            "body": "<p>To measure temperature and humidity I will use the DHT22 sensor. I soldered the sensor onto a perfboard, with a connector and a pull-up resistor between 3,3v and the signal pin. I put the sensor inside a Stevenson screen. The Stevenson screen protects the sensor from direct sun and rain, while allowing air to pass through. By avoiding the sun to heat the sensor, it allows to get more accurate temperature readings. To build it, I 3D printed all the parts, and attached them togheter with two threaded rods. I glued the perfboard with the sensor inside the Stevenson screen, and underneath I put the bracket that will hold the sensor up.&nbsp;<\/p><p>Down here you can find all the 3d printable files for the Stevenson screen.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step1/Temperature-Sensor/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 318,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5637.JPG",
+                    "modifiedDate": "2022-09-26 09:55:18.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0E/CK0V/L8IS54Q1/F0ECK0VL8IS54Q1.jpg",
+                    "imageNotes": [],
+                    "id": "F0ECK0VL8IS54Q1",
+                    "height": 2806
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5410.JPG",
+                    "modifiedDate": "2022-09-26 09:52:11.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8Q/KZ7K/L8IS54FG/F8QKZ7KL8IS54FG.jpg",
+                    "imageNotes": [],
+                    "id": "F8QKZ7KL8IS54FG",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5364.JPG",
+                    "modifiedDate": "2022-09-26 09:52:48.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAZ/65PB/L8IS54H8/FAZ65PBL8IS54H8.jpg",
+                    "imageNotes": [],
+                    "id": "FAZ65PBL8IS54H8",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5367.JPG",
+                    "modifiedDate": "2022-09-26 09:53:02.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQW/SGAC/L8IS54HT/FQWSGACL8IS54HT.jpg",
+                    "imageNotes": [],
+                    "id": "FQWSGACL8IS54HT",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Bandierina (4).jpg",
+                    "modifiedDate": "2022-09-26 09:50:56.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDA/BQZA/L8IS54BJ/FDABQZAL8IS54BJ.jpg",
+                    "imageNotes": [],
+                    "id": "FDABQZAL8IS54BJ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5447.JPG",
+                    "modifiedDate": "2022-09-26 10:02:33.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6C/V8AW/L8IS54XP/F6CV8AWL8IS54XP.jpg",
+                    "imageNotes": [],
+                    "id": "F6CV8AWL8IS54XP",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Bandierina (5).jpg",
+                    "modifiedDate": "2022-09-26 09:51:01.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZ4/5411/L8IS54BK/FZ45411L8IS54BK.jpg",
+                    "imageNotes": [],
+                    "id": "FZ45411L8IS54BK",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://www.tinkercad.com/embed/9JL2LbL2QZ8?editbtn=1\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Wind vane",
+                    "modifiedDate": "2022-09-26 10:05:41.0",
+                    "id": "FE2SL7LL8IS552E",
+                    "embedResourceUrl": "https://www.tinkercad.com/things/9JL2LbL2QZ8",
+                    "embedHost": "Tinkercad",
+                    "embedAuthor": "Giovanni Aggiustatutto"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FOT/902J/L8IS551D/forge-derivs/c44496dd1/Wind-vane-(2).svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wind-vane-(2).svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:06:06.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F5D/03S4/L8IS5W2S/F5D03S4L8IS5W2S.png",
+                        "imageNotes": [],
+                        "id": "F5D03S4L8IS5W2S",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wind vane (2).stl",
+                    "modifiedDate": "2022-09-26 10:05:27.0",
+                    "downloadUrl": "https://content.instructables.com/FOT/902J/L8IS551D/FOT902JL8IS551D.stl",
+                    "id": "FOT902JL8IS551D",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FOT/902J/L8IS551D/FOT902JL8IS551D.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FLN/6CXP/L8IS551I/forge-derivs/94b035671/Wind-vane-(1).svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wind-vane-(1).svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:06:10.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FK0/K56U/L8IS6SR0/FK0K56UL8IS6SR0.png",
+                        "imageNotes": [],
+                        "id": "FK0K56UL8IS6SR0",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wind vane (1).stl",
+                    "modifiedDate": "2022-09-26 10:05:28.0",
+                    "downloadUrl": "https://content.instructables.com/FLN/6CXP/L8IS551I/FLN6CXPL8IS551I.stl",
+                    "id": "FLN6CXPL8IS551I",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FLN/6CXP/L8IS551I/FLN6CXPL8IS551I.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FSB/TTEY/L8IS551J/forge-derivs/be7a3e901/Wind-vane.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wind-vane.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:06:11.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FEC/ECJ1/L8IS5YGL/FECECJ1L8IS5YGL.png",
+                        "imageNotes": [],
+                        "id": "FECECJ1L8IS5YGL",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wind vane.stl",
+                    "modifiedDate": "2022-09-26 10:05:29.0",
+                    "downloadUrl": "https://content.instructables.com/FSB/TTEY/L8IS551J/FSBTTEYL8IS551J.stl",
+                    "id": "FSBTTEYL8IS551J",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FSB/TTEY/L8IS551J/FSBTTEYL8IS551J.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FN2/O001/L8IS551K/forge-derivs/c003ddb01/Wind-vane-(4).svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wind-vane-(4).svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:06:12.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLZ/YLZL/L8IS67GZ/FLZYLZLL8IS67GZ.png",
+                        "imageNotes": [],
+                        "id": "FLZYLZLL8IS67GZ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wind vane (4).stl",
+                    "modifiedDate": "2022-09-26 10:05:29.0",
+                    "downloadUrl": "https://content.instructables.com/FN2/O001/L8IS551K/FN2O001L8IS551K.stl",
+                    "id": "FN2O001L8IS551K",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FN2/O001/L8IS551K/FN2O001L8IS551K.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FRQ/X97C/L8IS551L/forge-derivs/f437fcb21/Wind-vane-(3).svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Wind-vane-(3).svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:06:12.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWT/4Z7U/L8IS6G17/FWT4Z7UL8IS6G17.png",
+                        "imageNotes": [],
+                        "id": "FWT4Z7UL8IS6G17",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Wind vane (3).stl",
+                    "modifiedDate": "2022-09-26 10:05:29.0",
+                    "downloadUrl": "https://content.instructables.com/FRQ/X97C/L8IS551L/FRQX97CL8IS551L.stl",
+                    "id": "FRQX97CL8IS551L",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FRQ/X97C/L8IS551L/FRQX97CL8IS551L.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step2/Wind-Vane/",
+            "id": "SA9IQZNL8IS54ML",
+            "title": "Wind Vane",
+            "body": "<p>Then we have the wind vane, which detects which direction the wind is coming from. Also for this one I had to make some parts with the 3D printer. The wind vane has this arrow-shaped piece at the back and the tip at the front, with a bolt inside as a weight to balance it. The flag can rotate freely with a ball bearing that I put in the base. To detect the 4 cardinal points from which the wind comes (north, east, south, west) I will use 4 hall effect sensors, which are magnetic sensors that are activated when a magnet approaches.<\/p><p>My idea is to put the hall sensors like shown in the second photo, with the magnet spinning and activating the sensor of the cardinal point towards which the flag is turned. For intermediate points, e.g. north-east, the two corresponding sensors (north and east) will be activated. I have placed the magnetic sensors here on the base of the wind vane, raised of about 1 cm to keep them away from the metal bolts which can attract the magnet. On the upper part, that is free to rotate, I glued the magnet. This piece also has the function of protecting the sensors from the rain. I inserted the actual wind vane onto the threaded rod, and secured it with a self-locking nut. The hall sensors each have 3 wires, which go to their original board with the little LED, which is useful to see if the sensors work correctly. I soldered the four boards onto a perfboard. From there I used an old network cable to bring gnd and 5v to the sensors and the four signal pins to the main board, which we will see later. I put the four sensor's boards in this 3d printed box, with a piece of acrylic on top.<\/p><p>Down here you can find all the 3d printable files.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step2/Wind-Vane/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 158,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Anemometro (2).jpg",
+                    "modifiedDate": "2022-09-26 10:19:42.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9P/URCE/L8IS586S/F9PURCEL8IS586S.jpg",
+                    "imageNotes": [],
+                    "id": "F9PURCEL8IS586S",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Anemometro (1).jpg",
+                    "modifiedDate": "2022-09-26 10:19:37.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUI/EATV/L8IS586M/FUIEATVL8IS586M.jpg",
+                    "imageNotes": [],
+                    "id": "FUIEATVL8IS586M",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Anemometro (3).jpg",
+                    "modifiedDate": "2022-09-26 10:19:47.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCL/4289/L8IS586V/FCL4289L8IS586V.jpg",
+                    "imageNotes": [],
+                    "id": "FCL4289L8IS586V",
+                    "height": 2160
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://www.tinkercad.com/embed/4782PEYSDJi?editbtn=1\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Anemometer",
+                    "modifiedDate": "2022-09-26 10:23:42.0",
+                    "id": "FN8FXYOL8IS58GO",
+                    "embedResourceUrl": "https://www.tinkercad.com/things/4782PEYSDJi",
+                    "embedHost": "Tinkercad",
+                    "embedAuthor": "Giovanni Aggiustatutto"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FRD/U4T4/L8IS58KV/forge-derivs/c187435d1/Center-piece.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Center-piece.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:26:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLB/5YYF/L8IS607C/FLB5YYFL8IS607C.png",
+                        "imageNotes": [],
+                        "id": "FLB5YYFL8IS607C",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Center piece.stl",
+                    "modifiedDate": "2022-09-26 10:26:20.0",
+                    "downloadUrl": "https://content.instructables.com/FRD/U4T4/L8IS58KV/FRDU4T4L8IS58KV.stl",
+                    "id": "FRDU4T4L8IS58KV",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FRD/U4T4/L8IS58KV/FRDU4T4L8IS58KV.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F1C/3P7P/L8IS58KW/forge-derivs/31c5af3b1/Cup.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Cup.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-26 10:26:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F4Y/KBPO/L8IS58PC/F4YKBPOL8IS58PC.png",
+                        "imageNotes": [],
+                        "id": "F4YKBPOL8IS58PC",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Cup.stl",
+                    "modifiedDate": "2022-09-26 10:26:21.0",
+                    "downloadUrl": "https://content.instructables.com/F1C/3P7P/L8IS58KW/F1C3P7PL8IS58KW.stl",
+                    "id": "F1C3P7PL8IS58KW",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F1C/3P7P/L8IS58KW/F1C3P7PL8IS58KW.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Base.stl",
+                    "modifiedDate": "2022-09-26 10:26:45.0",
+                    "downloadUrl": "https://content.instructables.com/FQW/JY64/L8IS58PD/FQWJY64L8IS58PD.stl",
+                    "id": "FQWJY64L8IS58PD"
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step3/Anemometer/",
+            "id": "SP9LJ05L8IS587U",
+            "title": "Anemometer",
+            "body": "<p>Now comes the anemometer. I already talked about this in a video last year, which you can find <a href=\"https://youtu.be/EWfUigol30M\" rel=\"nofollow noopener noreferrer\">here<\/a>. I also made the anemometer with the 3D printer, and below you can find the STL files. The anemometer is composed of the base and the rotating part. For the rotating part, the cups and the center piece are printed separately and assembled with 3 screws. Inside the anemometer there is a magnetic hall sensor on the base and a magnet on the rotating part. The sensor sends out an impulse at each revolution. From the revolutions per minute we can calculate the wind speed, but at the moment I don't know what number I have to multiply the revolutions per minute by to get km/h. If someone knows how to calculate it, please write those calculations in the comments below. By what I found online, a rough (an probably wrong) estimation is to multiply the rpm by 0,18.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step3/Anemometer/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 59,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5640.JPG",
+                    "modifiedDate": "2022-09-26 10:30:02.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJ7/5QKD/L8IS59HB/FJ75QKDL8IS59HB.jpg",
+                    "imageNotes": [],
+                    "id": "FJ75QKDL8IS59HB",
+                    "height": 2806
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video 2_Moment.jpg",
+                    "modifiedDate": "2022-09-26 10:43:41.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0X/ZK5S/L8IS5CXU/F0XZK5SL8IS5CXU.jpg",
+                    "imageNotes": [],
+                    "id": "F0XZK5SL8IS5CXU",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5049.JPG",
+                    "modifiedDate": "2022-09-26 10:41:11.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FC7/GFN7/L8IS5CGO/FC7GFN7L8IS5CGO.jpg",
+                    "imageNotes": [],
+                    "id": "FC7GFN7L8IS5CGO",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step4/Rain-Gauge/",
+            "id": "SNY7WP3L8IS5HEK",
+            "title": "Rain Gauge",
+            "body": "<p>Lastly, there is the rain gauge. I showed this in a <a href=\"https://www.instructables.com/DIY-Arduino-Rain-Gauge/\" rel=\"noopener noreferrer\">previous Instructable<\/a>, so you can find all the details there, including the 3D printable files. However, this also uses a magnetic sensor, and each change of state of the sensor means that a certain amount of water has passed through.&nbsp;The rain is measured in mm of height.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step4/Rain-Gauge/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 124,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5525.JPG",
+                    "modifiedDate": "2022-09-26 10:49:58.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9W/HSNT/L8IS5GFC/F9WHSNTL8IS5GFC.jpg",
+                    "imageNotes": [],
+                    "id": "F9WHSNTL8IS5GFC",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Struttura (1).jpg",
+                    "modifiedDate": "2022-09-26 10:53:56.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJG/ION7/L8IS5H6Y/FJGION7L8IS5H6Y.jpg",
+                    "imageNotes": [],
+                    "id": "FJGION7L8IS5H6Y",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Struttura (5).jpg",
+                    "modifiedDate": "2022-09-26 10:53:51.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F87/1JZ1/L8IS5H69/F871JZ1L8IS5H69.jpg",
+                    "imageNotes": [],
+                    "id": "F871JZ1L8IS5H69",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Struttura (4).jpg",
+                    "modifiedDate": "2022-09-26 10:53:46.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPI/GPFR/L8IS5H4S/FPIGPFRL8IS5H4S.jpg",
+                    "imageNotes": [],
+                    "id": "FPIGPFRL8IS5H4S",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Struttura (2).jpg",
+                    "modifiedDate": "2022-09-26 10:54:01.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FX1/FDSW/L8IS5H6Z/FX1FDSWL8IS5H6Z.jpg",
+                    "imageNotes": [],
+                    "id": "FX1FDSWL8IS5H6Z",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step5/Aluminium-Frame/",
+            "id": "SV0OP5KL8IS5HEP",
+            "title": "Aluminium Frame",
+            "body": "<p>To make it easier to mount the weather station in it's final collocation, I will put the various sensors on a single structure. To make it, I used a rectangular aluminium profile. In the centre I fixed the rain gauge, and on the two sides I put the anemometer and the wind vane. To hold everything up I cut two more pieces of aluminium profile. On one side of them I made this nice big hole, which allows me to fix them without having the bolt sticking out underneath.&nbsp;After bolting everything togheter, this is the result. This step is optional, because if you want you can mount the single sensors on a structure you already have, for example the side of a roof.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step5/Aluminium-Frame/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 260,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Schema elettrico - ESPhome - ENG.png",
+                    "modifiedDate": "2022-09-26 12:32:41.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FK5/66R9/L8IS5JPT/FK566R9L8IS5JPT.png",
+                    "imageNotes": [],
+                    "id": "FK566R9L8IS5JPT",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video_Moment.jpg",
+                    "modifiedDate": "2022-09-26 12:34:13.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9X/BHRZ/L8IS5JRA/F9XBHRZL8IS5JRA.jpg",
+                    "imageNotes": [],
+                    "id": "F9XBHRZL8IS5JRA",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5596.JPG",
+                    "modifiedDate": "2022-09-26 12:35:08.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4G/ZQSI/L8IS5JSS/F4GZQSIL8IS5JSS.jpg",
+                    "imageNotes": [],
+                    "id": "F4GZQSIL8IS5JSS",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step6/Electronics-and-Pressure-Sensor/",
+            "id": "SFZLWJ6L8IS5RXK",
+            "title": "Electronics and Pressure Sensor",
+            "body": "<p>But now we have all the electronics, which will be in this junction box. To make the connections easier, I bought this board that carries the ESP32 pins on terminals. I don't know why, but my ESP32 doesn't fit on this board. So I had to make adapters with a perfboard to move the pins. I screwed the ESP32 in the box, and on the underside I put the antenna for the WiFi connection.<\/p><p>I almost forgot about the atmospheric pressure sensor, which is the BMP180. I put it here in the box, and to let the air pass through I made this grid on the underside. This sensor communicates via i2c, so it needs two wires to connect to the ESP32, other than 3,3v and GND.<\/p><p>Now we have all the other sensors coming in here with their wires. The temperature sensor has only one signal wire, and it connects directly to an ESP32's pin. The problem are the hall sensors of the anemometer, rain gauge and wind vane, which operate at 5v, while the ESP32 operates at 3.3v. So to convert the signal from 5v to 3.3v I will use some level converters, like these. To make everything neater, I soldered them onto perfboards. To make the connections between the boards and the ESP32 I used JST connectors, which are more solid than classic jumpers. Finally, I joined together the wires for gnd, 5v and 3.3v, and tidied up the wires with cable ties.<\/p><p>Above you can find the schematics for all the electrical connections for the sensors.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step6/Electronics-and-Pressure-Sensor/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 357,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Immagine 2022-09-24 181717.png",
+                "modifiedDate": "2022-09-26 13:54:46.0",
+                "width": 1920,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/F22/TH49/L8IS5UR5/F22TH49L8IS5UR5.png",
+                "imageNotes": [],
+                "id": "F22TH49L8IS5UR5",
+                "height": 1080
+            }],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step7/Home-Assistant/",
+            "id": "S2G46H0L8IS5RXP",
+            "title": "Home Assistant",
+            "body": "<p>The weather station will be connected to Home Assistant, which is a kind of local server for controlling the various home automation devices we have in our home. Home Assistant can be run on a Raspberry Pi or on a computer on a Virtual Machine, like I do. To connect the weather station to Home Assistant I will use ESPhome, which allows you to connect the ESP32 to Home Assistant. After setting everything up, I can see the weather station data in real time, either from the web page or the app. In addition, the data is recorded, and I can also see graphs of the long-term trend. <\/p><p>Step by step:<\/p><ol><li data-list=\"bullet\">Install Home Assistant on a Raspberry or on a computer with a Virtual Machine, if you haven't already done it (there are many tutorials online for the different systems)<\/li><li data-list=\"bullet\">From the official add-on store, install ESPhome<\/li><li data-list=\"bullet\">Add a new device in ESPhome and select ESP32<\/li><li data-list=\"bullet\">In the space for the ESPhome code, paste the following code <strong>after <\/strong>the one provided by ESPhome, and insert wifi ssid and password where needed:<\/li><\/ol><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">i2c:<\/div><div class=\"ql-code-block\" data-language=\"plain\">  sda: 21<\/div><div class=\"ql-code-block\" data-language=\"plain\">  scl: 22<\/div><div class=\"ql-code-block\" data-language=\"plain\">  scan: true<\/div><div class=\"ql-code-block\" data-language=\"plain\">  id: bus_a<\/div><div class=\"ql-code-block\" data-language=\"plain\"><br><\/div><div class=\"ql-code-block\" data-language=\"plain\">sensor:<\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: dht<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 4<\/div><div class=\"ql-code-block\" data-language=\"plain\">    temperature:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      name: \"Temperatura esterna\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    humidity:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      name: \"Umidità esterna\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    update_interval: 10s<\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: pulse_counter<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 23<\/div><div class=\"ql-code-block\" data-language=\"plain\">    count_mode:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      rising_edge: INCREMENT<\/div><div class=\"ql-code-block\" data-language=\"plain\">      falling_edge: INCREMENT<\/div><div class=\"ql-code-block\" data-language=\"plain\">    unit_of_measurement: 'mm'<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: 'Pioggia istantanea'<\/div><div class=\"ql-code-block\" data-language=\"plain\">    filters:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      - multiply: 0.173<\/div><div class=\"ql-code-block\" data-language=\"plain\"><br><\/div><div class=\"ql-code-block\" data-language=\"plain\">    total:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      unit_of_measurement: 'mm'<\/div><div class=\"ql-code-block\" data-language=\"plain\">      name: 'Pioggia'<\/div><div class=\"ql-code-block\" data-language=\"plain\">      accuracy_decimals: 3<\/div><div class=\"ql-code-block\" data-language=\"plain\">      filters:<\/div><div class=\"ql-code-block\" data-language=\"plain\">        - multiply: 0.173<\/div><div class=\"ql-code-block\" data-language=\"plain\">    update_interval: 5s  <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: bmp085<\/div><div class=\"ql-code-block\" data-language=\"plain\">    temperature:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      name: \"Temperatura centralina\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pressure:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      name: \"Pressione esterna\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    update_interval: 10s <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: pulse_counter<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 19<\/div><div class=\"ql-code-block\" data-language=\"plain\">    unit_of_measurement: 'Km/h'<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: 'Velocità del vento'<\/div><div class=\"ql-code-block\" data-language=\"plain\">    filters:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      - multiply: 0.18<\/div><div class=\"ql-code-block\" data-language=\"plain\">    update_interval: 5s   <\/div><div class=\"ql-code-block\" data-language=\"plain\">      <\/div><div class=\"ql-code-block\" data-language=\"plain\">      <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: uptime<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: Uptime   <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: adc<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 35<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: \"Luminosità esterna\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    unit_of_measurement: \"%\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    update_interval: 10s  <\/div><div class=\"ql-code-block\" data-language=\"plain\">    filters:<\/div><div class=\"ql-code-block\" data-language=\"plain\">     - multiply: 30<\/div><div class=\"ql-code-block\" data-language=\"plain\">      <\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">binary_sensor:<\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: gpio<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 33<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: \"Vento direzione NORD\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: gpio<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 25<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: \"Vento direzione OVEST\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: gpio<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 26<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: \"Vento direzione SUD\"<\/div><div class=\"ql-code-block\" data-language=\"plain\">    <\/div><div class=\"ql-code-block\" data-language=\"plain\">  - platform: gpio<\/div><div class=\"ql-code-block\" data-language=\"plain\">    pin: 27<\/div><div class=\"ql-code-block\" data-language=\"plain\">    name: \"Vento direzione EST\"<\/div><\/div><p><br><\/p><ol><li data-list=\"bullet\">Click install and on <em>plug into computer<\/em>, and connect the ESP32 to the computer with the micro usb cable<\/li><li data-list=\"bullet\">Follow the instructions on screen to install the code on the ESP32<\/li><\/ol>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step7/Home-Assistant/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 181,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "Bandierina (1).jpg",
+                "modifiedDate": "2022-09-26 09:51:06.0",
+                "width": 3840,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/F3D/UFCS/L8IS54BL/F3DUFCSL8IS54BL.jpg",
+                "imageNotes": [],
+                "id": "F3DUFCSL8IS54BL",
+                "height": 2160
+            }],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step8/Wind-Vane-Configuration/",
+            "id": "SKXRK39L8IS6V8S",
+            "title": "Wind Vane Configuration",
+            "body": "<p>The wind vane gives the states of the four sensors separately as binary sensors (on or off). To convert these four values to a more esay to read format (e.g. <em>north <\/em>or <em>south-west<\/em>) we have to create a custom sensor in Home Assistant. There is some code but it is very esay.<\/p><ol><li data-list=\"bullet\">To create the custom sensor, we have to edit the <em>configuration.yaml <\/em>fiel<\/li><li data-list=\"bullet\">For that we need to have the file editor plugin installed or something equivalent<\/li><li data-list=\"bullet\">Paste the following code under <em>sensor: <\/em><\/li><\/ol><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">- platform: template<\/div><div class=\"ql-code-block\" data-language=\"plain\">  sensors:<\/div><div class=\"ql-code-block\" data-language=\"plain\">    direzione_vento:<\/div><div class=\"ql-code-block\" data-language=\"plain\">      friendly_name: Direzione del vento<\/div><div class=\"ql-code-block\" data-language=\"plain\">      value_template: &gt;-<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% if states('binary_sensor.vento_direzione_ovest') == 'off' and states('binary_sensor.vento_direzione_nord') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        NORD-OVEST<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_est') == 'off' and states('binary_sensor.vento_direzione_nord') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        NORD-EST<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_ovest') == 'off' and states('binary_sensor.vento_direzione_sud') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        SUD-OVEST<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_est') == 'off' and states('binary_sensor.vento_direzione_sud') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        SUD-EST<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_nord') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        NORD<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_est') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        EST<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_sud') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        SUD<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% elif states('binary_sensor.vento_direzione_ovest') == 'off' %}<\/div><div class=\"ql-code-block\" data-language=\"plain\">        OVEST<\/div><div class=\"ql-code-block\" data-language=\"plain\">        {% endif %}<\/div><\/div><p><br><\/p><ol><li data-list=\"bullet\">Then, check the configuration and if it's valid reboot Home Assistant.<\/li><\/ol>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step8/Wind-Vane-Configuration/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 131,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Pluviometro.jpg",
+                    "modifiedDate": "2022-09-26 23:56:26.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHO/C41K/L8IS6SA2/FHOC41KL8IS6SA2.jpg",
+                    "imageNotes": [],
+                    "id": "FHOC41KL8IS6SA2",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Immagine 2022-09-27 085136.png",
+                    "modifiedDate": "2022-09-26 23:55:16.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F08/I75U/L8IS6S4P/F08I75UL8IS6S4P.png",
+                    "imageNotes": [],
+                    "id": "F08I75UL8IS6S4P",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step9/Rain-Gauge-Configuration/",
+            "id": "SVN8ZR7L8IS6V8V",
+            "title": "Rain Gauge Configuration",
+            "body": "<p>The rain gauge sends via ESPhome the total of rain, which increases at every step. If the ESP32 is rebooted, this value goes to zero. So, to have a value that can only increase and that reset when a certain amount of time has passed, we can use a <em>utility meter<\/em>, which is provided by Home Assistant. With that we can show in the dashboard the total rain, the rain of that day and so on.<\/p><ul> <li>Go to devices and then helpers<\/li> <li>Create a new hepler and select utility meter<\/li> <li>Select the rain gauge entity and insert the name of the conuter<\/li> <li>Select every how much time reset the counter (e.g. 24h or 1 month)<\/li><\/ul><p>Create other counters for every time interval you want to show the amount of rain for.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step9/Rain-Gauge-Configuration/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 164,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Immagine 2022-09-24 181717.png",
+                    "modifiedDate": "2022-09-26 23:58:38.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZN/REEB/L8IS6T95/FZNREEBL8IS6T95.png",
+                    "imageNotes": [],
+                    "id": "FZNREEBL8IS6T95",
+                    "height": 1080
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "Dashboard.txt",
+                    "modifiedDate": "2022-09-26 23:59:53.0",
+                    "downloadUrl": "https://content.instructables.com/F29/597B/L8IS6TCN/F29597BL8IS6TCN.txt",
+                    "id": "F29597BL8IS6TCN"
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step10/Dashboard/",
+            "id": "ST58UJBL8IS6V8Z",
+            "title": "Dashboard",
+            "body": "<p>Once the weather station is finally online, we can create the custom dashboard to show the sensors readings and graphs. For graphs I suggest to use the <a href=\"https://github.com/kalkih/mini-graph-card\" rel=\"nofollow noopener noreferrer\">mini graph card<\/a> integration, which can be installed via the Home Assistant Community Store. At the top you can find a screenshot of my dashboard, if you want to get ideas for your dashboard. Below i uploaded the code file of my dashboard, if you want to edit it via the text editor.<\/p><p>To record the data you can configure a database in Home Assistant (recorder integration). I haven't posted details on how to configure it because I'm still learing a lot about Home Assistant and I haven't finished configuring it.<\/p><p>To see the data from your smartphone you can download the Home Assistant app. To connect from outside the local network I'm using the Nabu Casa Cloud, which is the simplest solution but it's not free. There are other solutions but they are not totally safe.<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step10/Dashboard/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 77,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5639.JPG",
+                    "modifiedDate": "2022-09-27 00:03:04.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBQ/1M15/L8IS6V2V/FBQ1M15L8IS6V2V.jpg",
+                    "imageNotes": [],
+                    "id": "FBQ1M15L8IS6V2V",
+                    "height": 2806
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5650.JPG",
+                    "modifiedDate": "2022-09-27 00:03:15.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRC/YO9J/L8IS6V4S/FRCYO9JL8IS6V4S.jpg",
+                    "imageNotes": [],
+                    "id": "FRCYO9JL8IS6V4S",
+                    "height": 2806
+                }
+            ],
+            "showUrl": "/DIY-Weather-Station-With-ESP32/step11/Done/",
+            "id": "SCYNLL1L8IS6V93",
+            "title": "Done!",
+            "body": "<p>This project is done, and I hope you found it interesting. Of course, you can also build some of the sensors and not all of them. If you have any questions, write them here in the comments. If you want to see more details, please check the video that you can find at the top or&nbsp;<a href=\"https://youtu.be/ZnDZD35Qw7E\" rel=\"nofollow noopener noreferrer\">here<\/a>. It is in Italian, but don't worry, it has also english subtitles. Thanks a lot for reading my guide, bye!<\/p>",
+            "url": "https://www.instructables.com/DIY-Weather-Station-With-ESP32/step11/Done/"
+        }
+    ],
+    "classifications": [
+        {
+            "channels": [{
+                "name": "electronics",
+                "title": "Electronics",
+                "type": "channel"
+            }],
+            "name": "circuits",
+            "title": "Circuits",
+            "type": "category"
+        },
+        {
+            "channels": [{
+                "name": "electronics",
+                "title": "Electronics",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "science",
+                "title": "Science",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "3d-printing",
+                "title": "3D Printing",
+                "type": "subject"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "12",
+                "title": "12",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "university",
+                "title": "University+",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        },
+        {
+            "channels": [{
+                "name": "11",
+                "title": "11",
+                "type": "grade"
+            }],
+            "name": "teachers",
+            "title": "Teachers",
+            "type": "teachers"
+        }
+    ],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/ES5P4IHL8FXA4K3",
+    "modifiedDate": "2025-06-17 08:57:32.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Struttura (3).jpg",
+            "modifiedDate": "2022-09-26 10:54:06.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FJJ/WKD3/L8IS5H70/FJJWKD3L8IS5H70.jpg",
+            "imageNotes": [],
+            "id": "FJJWKD3L8IS5H70",
+            "height": 2160
+        },
+        {
+            "image": false,
+            "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FB4/R6D3/L8IS58KU/forge-derivs/82d871851/Base-.svf\"><\/iframe>",
+            "embedCoverImage": {
+                "image": true,
+                "embedType": "NONE",
+                "name": "Base-.svf.png01_thumb_200x200.png",
+                "modifiedDate": "2022-09-26 10:26:41.0",
+                "width": 200,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FDC/0USJ/L8IS6W3D/FDC0USJL8IS6W3D.png",
+                "imageNotes": [],
+                "id": "FDC0USJL8IS6W3D",
+                "height": 200
+            },
+            "embedType": "RICH",
+            "name": "Base .stl",
+            "modifiedDate": "2022-09-26 10:26:20.0",
+            "downloadUrl": "https://content.instructables.com/FB4/R6D3/L8IS58KU/FB4R6D3L8IS58KU.stl",
+            "id": "FB4R6D3L8IS58KU",
+            "embedResourceUrl": "https://content.instructables.com/ORIG/FB4/R6D3/L8IS58KU/FB4R6D3L8IS58KU.stl",
+            "embedHost": "instructables.com"
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "IMG_5635.JPG",
+            "modifiedDate": "2022-09-26 10:17:41.0",
+            "width": 5000,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FLM/OWDA/L8IS580T/FLMOWDAL8IS580T.jpg",
+            "imageNotes": [],
+            "id": "FLMOWDAL8IS580T",
+            "height": 2806
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Bandierina (3).jpg",
+            "modifiedDate": "2022-09-26 09:50:51.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FQ4/WRH0/L8IS54BI/FQ4WRH0L8IS54BI.jpg",
+            "imageNotes": [],
+            "id": "FQ4WRH0L8IS54BI",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Bandierina (2).jpg",
+            "modifiedDate": "2022-09-26 09:51:10.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F25/VLYV/L8IS54CA/F25VLYVL8IS54CA.jpg",
+            "imageNotes": [],
+            "id": "F25VLYVL8IS54CA",
+            "height": 2160
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Sens temperatura (1).jpg",
+            "modifiedDate": "2022-09-25 14:01:02.0",
+            "width": 3840,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FBU/KSP1/L8HCQOOM/FBUKSP1L8HCQOOM.jpg",
+            "imageNotes": [],
+            "id": "FBUKSP1L8HCQOOM",
+            "height": 2160
+        }
+    ],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2022-09-27 07:32:17.0"
+}
