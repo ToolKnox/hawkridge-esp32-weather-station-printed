@@ -1,0 +1,849 @@
+{
+    "favorites": 217,
+    "featureFlag": true,
+    "keywords": [
+        "Arduino rain gauge",
+        "DIY rain gauge",
+        "Rain gauge",
+        "Rain",
+        "Measuring rain",
+        "Arduino",
+        "Arduino wheater station",
+        "Raingauge",
+        "DIY wheater station",
+        "Wheater station",
+        "tinkercad"
+    ],
+    "commentingEnabled": true,
+    "urlString": "DIY-Arduino-Rain-Gauge",
+    "downloadUrl": "https://content.instructables.com/F7Y/155Q/L7VX3SCI/F7Y155QL7VX3SCI.png",
+    "publishDate": "2022-09-12 03:41:36.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/DIY-Arduino-Rain-Gauge/",
+    "title": "DIY Arduino Rain Gauge",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p>To construct the rain gauge, we will need:<\/p>\n<ul>\n <li>an M4 stainless steel threaded rod<\/li>\n <li>M4 self-locking nuts<\/li>\n <li>washers<\/li>\n <li>a flat aluminum profile<\/li>\n <li>a piece of plexiglass<\/li>\n <li>an Arduino (UNO, Nano or other)<\/li>\n <li>a hall effect sensor<\/li>\n <li>a magnet<\/li>\n <li>a few meters of thin 3-wire cable<\/li>\n <li>an LCD display with an i2c interface<\/li>\n<\/ul>\n<p>Tools I used:<\/p>\n<ul>\n <li>tin soldering iron<\/li>\n <li>3D printer<\/li>\n <li>wrenches<\/li>\n <li>computer with Arduino IDE<\/li>\n<\/ul>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FDSPFEZL7T28B2C.png",
+        "modifiedDate": "2022-09-10 07:55:35.0",
+        "width": 1297,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F7Y/155Q/L7VX3SCI/F7Y155QL7VX3SCI.png",
+        "imageNotes": [],
+        "id": "F7Y155QL7VX3SCI",
+        "height": 1080
+    },
+    "maxStepsAllowed": 151,
+    "id": "EOFC4FWL7T28B24",
+    "editVersion": 428,
+    "views": 62477,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "randofo",
+    "comments": 20,
+    "author": {
+        "website": {
+            "title": "",
+            "url": ""
+        },
+        "downloadUrl": "https://content.instructables.com/FZ8/Q027/L7887WB3/FZ8Q027L7887WB3.png",
+        "about": "DIY electronics, Arduino and ESP32 projects, home automation and much more! You can find me on YouTube (Giovanni Aggiustatutto) and on Instagram (@giovanniaggiustatutto).",
+        "socialHandles": [
+            {
+                "handle": "Giovanni Aggiustatutto",
+                "title": "YouTube"
+            },
+            {
+                "handle": "giovanniaggiustatutto",
+                "title": "Instagram"
+            }
+        ],
+        "id": "MMWN3O0L7887W9X",
+        "screenName": "Giovanni Aggiustatutto",
+        "isAdmin": false,
+        "followersCount": 671,
+        "recent": [
+            {
+                "urlString": "Portable-USB-C-Lab-Bench-Power-Supply-With-Magneti",
+                "downloadUrl": "https://content.instructables.com/FV6/6FBO/MGJQ2FJU/FV66FBOMGJQ2FJU.jpg",
+                "title": "Portable USB-C Lab Bench Power Supply With Magnetic Lamp"
+            },
+            {
+                "urlString": "ESP32-Irrigation-System-With-Water-Reservoir",
+                "downloadUrl": "https://content.instructables.com/FXU/O0H8/MBM8UVWU/FXUO0H8MBM8UVWU.jpg",
+                "title": "ESP32 Irrigation System With Water Reservoir"
+            },
+            {
+                "urlString": "All-in-one-RGBW-LEDs-Controller-With-Temperature-a",
+                "downloadUrl": "https://content.instructables.com/FGH/FO8G/M7G7O1F8/FGHFO8GM7G7O1F8.jpg",
+                "title": "All-in-one RGBW LEDs Controller With Temperature and PIR Sensors!"
+            },
+            {
+                "urlString": "Solar-Christmas-Lights",
+                "downloadUrl": "https://content.instructables.com/FAP/MXNM/M471JDIO/FAPMXNMM471JDIO.jpg",
+                "title": "Solar Christmas Lights"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 73,
+            "files": [
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/lOT6fkRSedY?feature=oembed\" title=\"Pluviometro FAI da TE - Misurare la PIOGGIA con Arduino\" width=\"1024\"><\/iframe>",
+                    "downloadUrl": "https://content.instructables.com/FOF/0FEN/L7VX3RH2/FOF0FENL7VX3RH2.jpg",
+                    "imageNotes": [],
+                    "embedAuthor": "Giovanni Aggiustatutto",
+                    "embedType": "VIDEO",
+                    "name": "Pluviometro FAI da TE - Misurare la PIOGGIA con Arduino",
+                    "modifiedDate": "2022-09-10 06:25:35.0",
+                    "width": 480,
+                    "mosaic": false,
+                    "id": "FOF0FENL7VX3RH2",
+                    "embedResourceUrl": "https://youtu.be/lOT6fkRSedY",
+                    "embedHost": "YouTube",
+                    "height": 360
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "M1.png",
+                    "modifiedDate": "2022-09-09 01:46:17.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDS/PFEZ/L7T28B2C/FDSPFEZL7T28B2C.png",
+                    "imageNotes": [],
+                    "id": "FDSPFEZL7T28B2C",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/",
+            "id": "S61G29PL7T28B3H",
+            "title": "DIY Arduino Rain Gauge",
+            "body": "<p>Today let's see how we can build a <strong>rain gauge<\/strong>, to measure the amount of rain falling. Building this rain gauge is not too difficult, and the total cost will be less than 10\u20ac. Our rain gauge is connected to an Arduino, which shows the amount of rain on an lcd display.<\/p>\n<p>To see more details about the construction, watch the <a href=\"https://youtu.be/lOT6fkRSedY\" rel=\"nofollow noopener noreferrer\">video on YouTube<\/a> (it is in <strong>Italian<\/strong> but it has <strong>English subtitles<\/strong>).<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 104,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Funzionamento (2).jpg",
+                    "modifiedDate": "2022-09-11 03:33:45.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI8/ZHPX/L7VXC3K2/FI8ZHPXL7VXC3K2.jpg",
+                    "imageNotes": [],
+                    "id": "FI8ZHPXL7VXC3K2",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Funzionamento (3).jpg",
+                    "modifiedDate": "2022-09-11 03:33:34.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVR/377M/L7VXC3K0/FVR377ML7VXC3K0.jpg",
+                    "imageNotes": [],
+                    "id": "FVR377ML7VXC3K0",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Funzionamento (1).jpg",
+                    "modifiedDate": "2022-09-11 03:33:40.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FY3/AISA/L7VXC3K1/FY3AISAL7VXC3K1.jpg",
+                    "imageNotes": [],
+                    "id": "FY3AISAL7VXC3K1",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step1/How-It-Works/",
+            "id": "SBVW5KNL7VXC3O4",
+            "title": "How It Works",
+            "body": "<p>Before we start building, let's see how the rain gauge works. In the base is a piece formed by two kinds of spoons, which is free to rotate. Rain is collected by the funnel and piped to the center. The water then fills part of the center piece first. At some point the piece turns over from the weight of the water, and the other half is filled. This cycle goes on, and each time the piece turns means that a certain amount of water has passed through. A magnetic sensor detects this movement, and each time adds a certain amount to the total.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step1/How-It-Works/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 80,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FTF/WUMP/L7VX3SL4/forge-derivs/def07fc51/FTFWUMPL7VX3SL4.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FTFWUMPL7VX3SL4.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-15 14:16:15.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FRO/UK5B/L832AWEL/FROUK5BL832AWEL.png",
+                        "imageNotes": [],
+                        "id": "FROUK5BL832AWEL",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Base.stl",
+                    "modifiedDate": "2022-09-10 08:13:54.0",
+                    "downloadUrl": "https://content.instructables.com/FTF/WUMP/L7VX3SL4/FTFWUMPL7VX3SL4.stl",
+                    "id": "FTFWUMPL7VX3SL4",
+                    "embedResourceUrl": "https://content.instructables.com/FTF/WUMP/L7VX3SL4/FTFWUMPL7VX3SL4.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FUC/57O4/L7VX3SL5/forge-derivs/9712b64e1/FUC57O4L7VX3SL5.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FUC57O4L7VX3SL5.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-15 14:15:58.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FTK/EJRC/L832BZ2D/FTKEJRCL832BZ2D.png",
+                        "imageNotes": [],
+                        "id": "FTKEJRCL832BZ2D",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Cucchiaio.stl",
+                    "modifiedDate": "2022-09-10 08:13:55.0",
+                    "downloadUrl": "https://content.instructables.com/FUC/57O4/L7VX3SL5/FUC57O4L7VX3SL5.stl",
+                    "id": "FUC57O4L7VX3SL5",
+                    "embedResourceUrl": "https://content.instructables.com/FUC/57O4/L7VX3SL5/FUC57O4L7VX3SL5.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FJS/J4RX/L7VX3SL6/forge-derivs/aabcd7ee1/FJSJ4RXL7VX3SL6.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FJSJ4RXL7VX3SL6.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2022-09-15 14:15:44.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F18/928N/L832BM1O/F18928NL832BM1O.png",
+                        "imageNotes": [],
+                        "id": "F18928NL832BM1O",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Imbuto.stl",
+                    "modifiedDate": "2022-09-10 08:13:55.0",
+                    "downloadUrl": "https://content.instructables.com/FJS/J4RX/L7VX3SL6/FJSJ4RXL7VX3SL6.stl",
+                    "id": "FJSJ4RXL7VX3SL6",
+                    "embedResourceUrl": "https://content.instructables.com/FJS/J4RX/L7VX3SL6/FJSJ4RXL7VX3SL6.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe width=\"725\" height=\"453\" src=\"https://www.tinkercad.com/embed/dFoBhoHPrp2?editbtn=1\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"><\/iframe>",
+                    "embedType": "RICH",
+                    "name": "Pluviometro",
+                    "modifiedDate": "2022-09-10 08:15:22.0",
+                    "id": "F5O72UFL7VX3SLL",
+                    "embedResourceUrl": "https://www.tinkercad.com/things/dFoBhoHPrp2?sharecode=B9Km-sOqZi1Tx_6jX_-gvVoLdy9omUZCSzRw7gJKcZc",
+                    "embedHost": "Tinkercad",
+                    "embedAuthor": "Giovanni Aggiustatutto"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video 2_Moment(2).jpg",
+                    "modifiedDate": "2022-09-10 08:18:35.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FC0/5HRP/L7VX3SMI/FC05HRPL7VX3SMI.jpg",
+                    "imageNotes": [],
+                    "id": "FC05HRPL7VX3SMI",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Video 2_Moment.jpg",
+                    "modifiedDate": "2022-09-10 08:18:40.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIF/ILY6/L7VX3SMJ/FIFILY6L7VX3SMJ.jpg",
+                    "imageNotes": [],
+                    "id": "FIFILY6L7VX3SMJ",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step2/3D-Printing/",
+            "id": "SKP0XLGL7T28B3K",
+            "title": "3D Printing",
+            "body": "<p>First, I 3d printed the various pieces of which this rain gauge is composed. I used white PLA to print them. PLA is not the optimal material to keep outside, and other materials, such as PETG, are better. However, I have other objects printed in PLA that have been outside for more than 6 months and have never had any problems. Below are the .stl files of the drawings, and the Tinkercad project link where you can edit the drawings.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step2/3D-Printing/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 91,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Assemblaggio (1).jpg",
+                    "modifiedDate": "2022-09-11 03:40:53.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0I/PLAN/L7VXC40H/F0IPLANL7VXC40H.jpg",
+                    "imageNotes": [],
+                    "id": "F0IPLANL7VXC40H",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Assemblaggio (4).jpg",
+                    "modifiedDate": "2022-09-11 03:40:49.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F73/DKT5/L7VXC40G/F73DKT5L7VXC40G.jpg",
+                    "imageNotes": [],
+                    "id": "F73DKT5L7VXC40G",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Assemblaggio (2).jpg",
+                    "modifiedDate": "2022-09-11 03:40:39.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIT/MK4C/L7VXC40E/FITMK4CL7VXC40E.jpg",
+                    "imageNotes": [],
+                    "id": "FITMK4CL7VXC40E",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Assemblaggio (3).jpg",
+                    "modifiedDate": "2022-09-11 03:40:44.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FGK/5MB5/L7VXC40F/FGK5MB5L7VXC40F.jpg",
+                    "imageNotes": [],
+                    "id": "FGK5MB5L7VXC40F",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step3/Assemblying/",
+            "id": "SPIR9ICL7VXC426",
+            "title": "Assemblying",
+            "body": "<p>First, I cut a piece of M5 threaded rod. To file the end well, I spun the threaded bar with the electric screwdriver, holding the file steady. Then I put a self-locking nut on the threaded bar, threaded the center piece and put another nut on it. I fastened the threaded rod to the base as well, in the grooves. In the end, I have the center piece moving freely, stopped by two self-locking nuts and two washers, and the threaded rod secured at the two sides with nuts and washers.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step3/Assemblying/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 118,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sensore (2).jpg",
+                    "modifiedDate": "2022-09-11 12:46:42.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5K/03TN/L7XCKX15/F5K03TNL7XCKX15.jpg",
+                    "imageNotes": [],
+                    "id": "F5K03TNL7XCKX15",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sensore (3).jpg",
+                    "modifiedDate": "2022-09-11 12:46:23.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FL2/X5J0/L7XCKX11/FL2X5J0L7XCKX11.jpg",
+                    "imageNotes": [],
+                    "id": "FL2X5J0L7XCKX11",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sensore (4).jpg",
+                    "modifiedDate": "2022-09-11 12:46:28.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7L/LM7Y/L7XCKX12/F7LLM7YL7XCKX12.jpg",
+                    "imageNotes": [],
+                    "id": "F7LLM7YL7XCKX12",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sensore (5).jpg",
+                    "modifiedDate": "2022-09-11 12:46:32.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FB1/ZNAA/L7XCKX13/FB1ZNAAL7XCKX13.jpg",
+                    "imageNotes": [],
+                    "id": "FB1ZNAAL7XCKX13",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Sensore (1).jpg",
+                    "modifiedDate": "2022-09-11 12:46:37.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDF/4BLV/L7XCKX14/FDF4BLVL7XCKX14.jpg",
+                    "imageNotes": [],
+                    "id": "FDF4BLVL7XCKX14",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step4/Magnetic-Sensor/",
+            "id": "S8BR2Z2L7XCKY5S",
+            "title": "Magnetic Sensor",
+            "body": "<p>The center piece moves as water passes by, and we will use a hall effect sensor and an Arduino to detect the movement. Hall sensors are magnetic field sensors, in fact when I approach the magnet the LED turns on and when I move it away it turns off. To connect the sensor to the Arduino I will use a telephone wire, which has 4 wires in it. With the tin soldering iron I removed the connector that the sensor board had, and soldered three wires to the contacts for signal, positive and negative. I put the sensor in a clear shrink sleeve to protect it from water. At both ends I put some hot glue on it.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step4/Magnetic-Sensor/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 46,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Montaggio sensore (4).jpg",
+                    "modifiedDate": "2022-09-11 12:59:36.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FH1/DDS2/L7XCKZFJ/FH1DDS2L7XCKZFJ.jpg",
+                    "imageNotes": [],
+                    "id": "FH1DDS2L7XCKZFJ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Montaggio sensore (2).jpg",
+                    "modifiedDate": "2022-09-11 12:59:26.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4D/3VAF/L7XCKZDQ/F4D3VAFL7XCKZDQ.jpg",
+                    "imageNotes": [],
+                    "id": "F4D3VAFL7XCKZDQ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Montaggio sensore (3).jpg",
+                    "modifiedDate": "2022-09-11 12:59:31.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7F/4F1F/L7XCKZEX/F7F4F1FL7XCKZEX.jpg",
+                    "imageNotes": [],
+                    "id": "F7F4F1FL7XCKZEX",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Montaggio sensore (1).jpg",
+                    "modifiedDate": "2022-09-11 12:59:21.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FB1/T3DG/L7XCKZD2/FB1T3DGL7XCKZD2.jpg",
+                    "imageNotes": [],
+                    "id": "FB1T3DGL7XCKZD2",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step5/Mounting-the-Sensor/",
+            "id": "SQY3R6XL7XCKZLH",
+            "title": "Mounting the Sensor",
+            "body": "<p>Then I glued a magnet onto the center piece. I glued the sensor to the base, so that the magnet activates it when the center piece is in one of two positions, and I also put a cable tie on it to better secure the sensor.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step5/Mounting-the-Sensor/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 59,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5054.JPG",
+                    "modifiedDate": "2022-09-11 13:50:51.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1W/DFCE/L7XCL43S/F1WDFCEL7XCL43S.jpg",
+                    "imageNotes": [],
+                    "id": "F1WDFCEL7XCL43S",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5056.JPG",
+                    "modifiedDate": "2022-09-11 13:51:04.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWA/M6PY/L7XCL43T/FWAM6PYL7XCL43T.jpg",
+                    "imageNotes": [],
+                    "id": "FWAM6PYL7XCL43T",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Montaggio 2.jpg",
+                    "modifiedDate": "2022-09-11 13:52:17.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFY/ZD4X/L7XCL44W/FFYZD4XL7XCL44W.jpg",
+                    "imageNotes": [],
+                    "id": "FFYZD4XL7XCL44W",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step6/Assemblying-Again/",
+            "id": "S2VFG0KL7XCL7Y1",
+            "title": "Assemblying Again...",
+            "body": "<p>To join the base and the funnel I will use a piece of plexiglass, which allows me to see inside if everything is working. To join these three pieces I used a flat aluminum profile, some pieces of M4 threaded rod, M4 self-locking nuts and washers. In the end it should all come out as shown in the picture.&nbsp;<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step6/Assemblying-Again/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 39,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Rete (3).jpg",
+                    "modifiedDate": "2022-09-11 13:57:28.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJ2/1DJX/L7XCL49S/FJ21DJXL7XCL49S.jpg",
+                    "imageNotes": [],
+                    "id": "FJ21DJXL7XCL49S",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Rete (1).jpg",
+                    "modifiedDate": "2022-09-11 13:57:18.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHW/3MI0/L7XCL49Q/FHW3MI0L7XCL49Q.jpg",
+                    "imageNotes": [],
+                    "id": "FHW3MI0L7XCL49Q",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Rete (2).jpg",
+                    "modifiedDate": "2022-09-11 13:57:23.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FR3/J5W8/L7XCL49R/FR3J5W8L7XCL49R.jpg",
+                    "imageNotes": [],
+                    "id": "FR3J5W8L7XCL49R",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step7/Adding-Mesh/",
+            "id": "S4VNO8FL7XCL7Y6",
+            "title": "Adding Mesh",
+            "body": "<p>At first I was thinking of putting a mosquito net over the rain gauge to prevent leaves from getting in. However, the net was too fine and retained water, so I won't put it there for the time being.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step7/Adding-Mesh/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 75,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino (2).jpg",
+                    "modifiedDate": "2022-09-11 14:07:16.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FJO/ID8V/L7XCL4EO/FJOID8VL7XCL4EO.jpg",
+                    "imageNotes": [],
+                    "id": "FJOID8VL7XCL4EO",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino (3).jpg",
+                    "modifiedDate": "2022-09-11 14:07:21.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHU/97U2/L7XCL4EQ/FHU97U2L7XCL4EQ.jpg",
+                    "imageNotes": [],
+                    "id": "FHU97U2L7XCL4EQ",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino (1).jpg",
+                    "modifiedDate": "2022-09-11 14:07:26.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKG/0VC1/L7XCL4ER/FKG0VC1L7XCL4ER.jpg",
+                    "imageNotes": [],
+                    "id": "FKG0VC1L7XCL4ER",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step8/Arduino-Test/",
+            "id": "SBCHT19L7XCL7YB",
+            "title": "Arduino Test",
+            "body": "<p>Now I got the Arduino, and I connected it to the computer. On the IDE I went into the examples and loaded the one that turns on an LED when a button is pressed. I connected positive and negative of the sensor to 5v and gnd of the Arduino, and I connected the output of the sensor to pin 2. I also put an led between gnd and pin 13, with a 680 ohm resistor.&nbsp;<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step8/Arduino-Test/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 148,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5029.JPG",
+                    "modifiedDate": "2022-09-11 14:12:40.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F59/HTY0/L7XCL4PZ/F59HTY0L7XCL4PZ.jpg",
+                    "imageNotes": [],
+                    "id": "F59HTY0L7XCL4PZ",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Calibrazione (1).jpg",
+                    "modifiedDate": "2022-09-11 14:12:18.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5M/KJW2/L7XCL4OM/F5MKJW2L7XCL4OM.jpg",
+                    "imageNotes": [],
+                    "id": "F5MKJW2L7XCL4OM",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Calibrazione (2).jpg",
+                    "modifiedDate": "2022-09-11 14:12:24.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPC/HNQ0/L7XCL4ON/FPCHNQ0L7XCL4ON.jpg",
+                    "imageNotes": [],
+                    "id": "FPCHNQ0L7XCL4ON",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step9/Calculations/",
+            "id": "S69S5STL7XCL7YG",
+            "title": "Calculations",
+            "body": "<p>Now we need to figure out how much water it takes to get the center piece from one position to the other. To measure the water I will use this little 1-milliliter teaspoon. I put one milliliter after another until the center piece has moved and the LED lights up. Then I put in more water, and the center piece moved to the other side. To get the most accurate measurement possible, I counted the milliliters needed to move the center piece 50 times. By averaging, I got 2.52 milliliters per displacement. We need to find the rainfall in millimeters in height, though. To do this I measured the size of the funnel and found the area. Using the inverse volume formula I found that each movement of the center piece corresponds to 0.173 mm of rain. The calculations I made can be found in the <em>picture above<\/em>.<em> <\/em><\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step9/Calculations/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 169,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Schema.png",
+                    "modifiedDate": "2022-09-11 14:33:28.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKM/P7RL/L7XCL5SL/FKMP7RLL7XCL5SL.png",
+                    "imageNotes": [],
+                    "id": "FKMP7RLL7XCL5SL",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino e display (1).jpg",
+                    "modifiedDate": "2022-09-11 14:18:50.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRZ/R8OM/L7XCL5BL/FRZR8OML7XCL5BL.jpg",
+                    "imageNotes": [],
+                    "id": "FRZR8OML7XCL5BL",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino e display (2).jpg",
+                    "modifiedDate": "2022-09-11 14:18:55.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2N/DHC5/L7XCL5BM/F2NDHC5L7XCL5BM.jpg",
+                    "imageNotes": [],
+                    "id": "F2NDHC5L7XCL5BM",
+                    "height": 2160
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Arduino e display (3).jpg",
+                    "modifiedDate": "2022-09-11 14:19:00.0",
+                    "width": 3840,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKG/TI8Z/L7XCL5BN/FKGTI8ZL7XCL5BN.jpg",
+                    "imageNotes": [],
+                    "id": "FKGTI8ZL7XCL5BN",
+                    "height": 2160
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step10/Arduino/",
+            "id": "SWBEEFOL7XCL7YL",
+            "title": "Arduino",
+            "body": "<p>I entered this value into the program for the Arduino, which you will find below. I uploaded the program to the Arduino. To see the data read from the rain gauge I will use an lcd display with the i2c interface. I connected the display to the Arduino with 4 wires. I have powered the Arduino, and everything seems to work fine. If I put water in the rain gauge, the mechanism inside goes back and forth, and with each shot the millimeters of rain increase.<\/p>\n<p><br><\/p>\n<pre class=\"ql-syntax\" spellcheck=\"false\">#include &lt;Wire.h&gt; \n#include &lt;LiquidCrystal_I2C.h&gt;\n\nLiquidCrystal_I2C lcd(0x27,20,4);\n\nconst float mmPerPulse = 0.173;  //put here the value of rain in mm for each movement of the bucket\n\nfloat mmTotali = 0;\nint sensore = 0;\nint statoPrecedente = 0;\n\nvoid setup() {\n  pinMode(9, INPUT);\n\n  lcd.init();\n  lcd.init();\n  \n  lcd.backlight();\n\n  lcd.setCursor(4,0);\n  lcd.print(\"Pluviometro\");\n  lcd.setCursor(7,2);\n  lcd.print(\"RESET\");\n\n  delay(1000);\n\n  lcd.clear();\n}\n\nvoid loop() {\n  sensore = digitalRead(9);\n  \n  if (sensore != statoPrecedente) {\n    mmTotali = mmTotali + mmPerPulse;\n  }\n  \n  delay(500);\n  \n  statoPrecedente = sensore;\n\n \n  lcd.setCursor(4,0);\n  lcd.print(\"Pluviometro\");\n  lcd.setCursor(2,2);\n  lcd.print(\"Pioggia totale:\");\n  lcd.setCursor(2,3);\n  lcd.print(mmTotali);\n  lcd.setCursor(7,3);\n  lcd.print(\"mm\");\n<\/pre>\n<h1>}<\/h1>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step10/Arduino/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 28,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5072.JPG",
+                    "modifiedDate": "2022-09-11 14:35:43.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9Q/QGFZ/L7XCL6JK/F9QQGFZL7XCL6JK.jpg",
+                    "imageNotes": [],
+                    "id": "F9QQGFZL7XCL6JK",
+                    "height": 3333
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_5069.JPG",
+                    "modifiedDate": "2022-09-11 14:35:30.0",
+                    "width": 5000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7K/09QV/L7XCL6JJ/F7K09QVL7XCL6JJ.jpg",
+                    "imageNotes": [],
+                    "id": "F7K09QVL7XCL6JJ",
+                    "height": 3333
+                }
+            ],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step11/Testing/",
+            "id": "SWFQONUL7XCL7YR",
+            "title": "Testing",
+            "body": "<p>Now we have to test the rain gauge with some real rain. It seems like it worked fine, with about 30 minutes of rain it showed 1 mm.<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step11/Testing/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 45,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "IMG_5042.JPG",
+                "modifiedDate": "2022-09-11 14:13:30.0",
+                "width": 5000,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FI3/GFRT/L7XCL4RB/FI3GFRTL7XCL4RB.jpg",
+                "imageNotes": [],
+                "id": "FI3GFRTL7XCL4RB",
+                "height": 3333
+            }],
+            "showUrl": "/DIY-Arduino-Rain-Gauge/step12/Done/",
+            "id": "S9Z9MTRL7XCL7YV",
+            "title": "Done!",
+            "body": "<p>So, this project is finished. If you want to see more details, please check the video that you can find at the top or <a href=\"https://youtu.be/lOT6fkRSedY\" rel=\"nofollow noopener noreferrer\">here<\/a>. It is in Italian, but don't worry, it has also english subtitles.<\/p>\n<p>Ciao, and I will see you next time!<\/p>",
+            "url": "https://www.instructables.com/DIY-Arduino-Rain-Gauge/step12/Done/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "sensors",
+            "title": "Sensors",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EOFC4FWL7T28B24",
+    "modifiedDate": "2022-09-17 14:32:18.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "M1 - P.png",
+            "modifiedDate": "2022-09-10 07:54:03.0",
+            "width": 1920,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F92/PE99/L7VX3SBY/F92PE99L7VX3SBY.png",
+            "imageNotes": [],
+            "id": "F92PE99L7VX3SBY",
+            "height": 1920
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "M1 - P.png",
+            "modifiedDate": "2022-09-10 07:53:21.0",
+            "width": 1920,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F4T/OPKA/L7VX3SBK/F4TOPKAL7VX3SBK.png",
+            "imageNotes": [],
+            "id": "F4TOPKAL7VX3SBK",
+            "height": 1920
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "M1.png",
+            "modifiedDate": "2022-09-09 01:44:14.0",
+            "width": 1920,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FNU/SJ2U/L7T28B27/FNUSJ2UL7T28B27.png",
+            "imageNotes": [],
+            "id": "FNUSJ2UL7T28B27",
+            "height": 1080
+        }
+    ],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2022-09-12 11:49:39.0"
+}
