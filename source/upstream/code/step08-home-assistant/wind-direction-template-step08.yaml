@@ -1,0 +1,22 @@
+- platform: template
+  sensors:
+    direzione_vento:
+      friendly_name: Direzione del vento
+      value_template: >-
+        {% if states('binary_sensor.vento_direzione_ovest') == 'off' and states('binary_sensor.vento_direzione_nord') == 'off' %}
+        NORD-OVEST
+        {% elif states('binary_sensor.vento_direzione_est') == 'off' and states('binary_sensor.vento_direzione_nord') == 'off' %}
+        NORD-EST
+        {% elif states('binary_sensor.vento_direzione_ovest') == 'off' and states('binary_sensor.vento_direzione_sud') == 'off' %}
+        SUD-OVEST
+        {% elif states('binary_sensor.vento_direzione_est') == 'off' and states('binary_sensor.vento_direzione_sud') == 'off' %}
+        SUD-EST
+        {% elif states('binary_sensor.vento_direzione_nord') == 'off' %}
+        NORD
+        {% elif states('binary_sensor.vento_direzione_est') == 'off' %}
+        EST
+        {% elif states('binary_sensor.vento_direzione_sud') == 'off' %}
+        SUD
+        {% elif states('binary_sensor.vento_direzione_ovest') == 'off' %}
+        OVEST
+        {% endif %}

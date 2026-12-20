@@ -1,0 +1,444 @@
+views:
+  - theme: Backend-selected
+    icon: ''
+    title: Meteo
+    badges: []
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.temperatura_esterna
+            hours_to_show: 24
+            line_color: red
+            font_size: 150
+            name: Temperatura
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.temperatura_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.temperatura_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.temperatura_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: true
+              state: true
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.umidita_esterna
+            hours_to_show: 24
+            line_color: blue
+            font_size: 150
+            name: Umidità
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.umidita_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.umidita_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.umidita_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: true
+              state: true
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.pressione_esterna
+            hours_to_show: 24
+            line_color: '#32cd32'
+            font_size: 150
+            name: Pressione atmosferica
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.pressione_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.pressione_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.pressione_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: true
+              state: true
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.pioggia_totale
+            line_color: '#6495ed'
+            font_size: 150
+            hours_to_show: 24
+            name: Pioggia
+          - type: horizontal-stack
+            cards:
+              - type: custom:mini-graph-card
+                entities:
+                  - sensor.pioggia_oraria
+                line_color: '#6495ed'
+                line_width: 8
+                font_size: 75
+                hours_to_show: 1
+                name: Ultima ora
+              - type: custom:mini-graph-card
+                entities:
+                  - sensor.pioggia_giornaliera
+                line_color: '#6495ed'
+                line_width: 8
+                font_size: 75
+                hours_to_show: 24
+                name: Oggi
+              - type: custom:mini-graph-card
+                entities:
+                  - sensor.pioggia_giornaliera
+                line_color: '#6495ed'
+                line_width: 8
+                font_size: 75
+                hours_to_show: 168
+                name: Settimana
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.pioggia_mensile
+            name: Questo mese
+            group_by: date
+            hours_to_show: 744
+            line_color: '#6495ed'
+            show:
+              graph: bar
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.pioggia_annuale
+            name: Anno
+            group_by: date
+            hours_to_show: 8760
+            show:
+              graph: false
+      - type: vertical-stack
+        cards:
+          - type: entity
+            entity: sensor.direzione_vento
+            icon: mdi:compass-rose
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.velocita_del_vento
+            hours_to_show: 24
+            line_color: red
+            font_size: 150
+            name: Velocità del vento
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.velocita_del_vento
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.velocita_del_vento
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: true
+              state: true
+  - theme: Backend-selected
+    title: Temperatura
+    path: temperatura
+    icon: mdi:thermometer-lines
+    badges: []
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.temperatura_esterna
+            hours_to_show: 24
+            line_color: red
+            font_size: 300
+            name: Temperatura
+            height: 300
+      - type: markdown
+        content: ' '
+        title: '  '
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.temperatura_esterna
+            hours_to_show: 168
+            line_color: red
+            name: Temperature questa settimana
+            height: 150
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.temperatura_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.temperatura_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.temperatura_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: false
+              state: true
+            height: 150
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.temperatura_esterna
+            hours_to_show: 720
+            line_color: red
+            name: Temperature questo mese
+            height: 150
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.temperatura_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.temperatura_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.temperatura_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questo mese
+            hours_to_show: 720
+            group_by: date
+            show:
+              icon: false
+              name: false
+              state: true
+            height: 150
+  - theme: Backend-selected
+    title: Umidità
+    path: umidita
+    icon: mdi:water-percent
+    badges: []
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.umidita_esterna
+            hours_to_show: 24
+            line_color: blue
+            font_size: 300
+            name: Umidità
+            height: 300
+      - type: markdown
+        content: ' '
+        title: '  '
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.umidita_esterna
+            hours_to_show: 168
+            line_color: blue
+            name: Umidità questa settimana
+            height: 150
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.umidita_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.umidita_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.umidita_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: false
+              state: true
+            height: 150
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.umidita_esterna
+            hours_to_show: 720
+            line_color: blue
+            name: Umidità questo mese
+            height: 150
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.umidita_esterna
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.umidita_esterna
+                aggregate_func: min
+                name: Min
+              - entity: sensor.umidita_esterna
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questo mese
+            hours_to_show: 720
+            group_by: date
+            show:
+              icon: false
+              name: false
+              state: true
+            height: 150
+  - theme: Backend-selected
+    title: Vento
+    path: vento
+    icon: mdi:weather-windy
+    badges: []
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: entity
+            entity: sensor.direzione_vento
+            icon: mdi:compass-rose
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.velocita_del_vento
+            hours_to_show: 24
+            line_color: red
+            font_size: 150
+            name: Velocità del vento
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.velocita_del_vento
+                aggregate_func: max
+                name: Max
+                color: orange
+              - entity: sensor.velocita_del_vento
+                aggregate_func: avg
+                name: Media
+                color: green
+            name: Questa settimana
+            hours_to_show: 168
+            group_by: date
+            show:
+              icon: false
+              name: true
+              state: false
+  - theme: Backend-selected
+    title: Pioggia
+    path: pioggia
+    icon: mdi:weather-pouring
+    badges: []
+    cards:
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - sensor.pioggia_totale
+            line_color: '#6495ed'
+            font_size: 150
+            hours_to_show: 24
+            name: Pioggia
+          - type: horizontal-stack
+            cards:
+              - type: custom:mini-graph-card
+                entities:
+                  - sensor.pioggia_oraria
+                line_color: '#6495ed'
+                line_width: 8
+                font_size: 75
+                hours_to_show: 1
+                name: Ultima ora
+                show:
+                  icon: false
+              - type: custom:mini-graph-card
+                entities:
+                  - sensor.pioggia_giornaliera
+                line_color: '#6495ed'
+                line_width: 8
+                font_size: 75
+                hours_to_show: 24
+                name: Oggi
+                show:
+                  icon: false
+              - type: custom:mini-graph-card
+                entities:
+                  - sensor.pioggia_giornaliera
+                line_color: '#6495ed'
+                line_width: 8
+                font_size: 75
+                hours_to_show: 168
+                name: Settimana
+                show:
+                  icon: false
+      - type: vertical-stack
+        cards:
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.pioggia_mensile
+            name: Questo mese
+            group_by: date
+            hours_to_show: 744
+            line_color: '#6495ed'
+            show:
+              graph: bar
+          - type: custom:mini-graph-card
+            entities:
+              - entity: sensor.pioggia_annuale
+            name: Anno
+            group_by: date
+            hours_to_show: 8760
+            show:
+              graph: false
+  - theme: Backend-selected
+    title: Altri
+    path: altri
+    icon: mdi:cogs
+    badges: []
+    cards:
+      - type: entity
+        entity: sensor.temperatura_centralina
+      - type: entity
+        entity: sensor.uptime
+title: Stazione meteo

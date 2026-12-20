@@ -1,0 +1,81 @@
+i2c:
+  sda: 21
+  scl: 22
+  scan: true
+  id: bus_a
+
+sensor:
+  - platform: dht
+    pin: 4
+    temperature:
+      name: "Temperatura esterna"
+    humidity:
+      name: "Umidità esterna"
+    update_interval: 10s
+
+
+  - platform: pulse_counter
+    pin: 23
+    count_mode:
+      rising_edge: INCREMENT
+      falling_edge: INCREMENT
+    unit_of_measurement: 'mm'
+    name: 'Pioggia istantanea'
+    filters:
+      - multiply: 0.173
+
+    total:
+      unit_of_measurement: 'mm'
+      name: 'Pioggia'
+      accuracy_decimals: 3
+      filters:
+        - multiply: 0.173
+    update_interval: 5s
+
+
+  - platform: bmp085
+    temperature:
+      name: "Temperatura centralina"
+    pressure:
+      name: "Pressione esterna"
+    update_interval: 10s
+
+
+  - platform: pulse_counter
+    pin: 19
+    unit_of_measurement: 'Km/h'
+    name: 'Velocità del vento'
+    filters:
+      - multiply: 0.18
+    update_interval: 5s
+
+
+  - platform: uptime
+    name: Uptime
+
+
+  - platform: adc
+    pin: 35
+    name: "Luminosità esterna"
+    unit_of_measurement: "%"
+    update_interval: 10s
+    filters:
+     - multiply: 30
+
+
+binary_sensor:
+  - platform: gpio
+    pin: 33
+    name: "Vento direzione NORD"
+
+  - platform: gpio
+    pin: 25
+    name: "Vento direzione OVEST"
+
+  - platform: gpio
+    pin: 26
+    name: "Vento direzione SUD"
+
+  - platform: gpio
+    pin: 27
+    name: "Vento direzione EST"
